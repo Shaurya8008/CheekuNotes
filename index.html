@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CheekuNotes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span class="peach" aria-hidden="true"><span></span></span>CheekuNotes</h1>
+      <p>Turn long study notes into a short summary, key points and quiz questions.</p>
+    </header>
+
+    <form novalidate>
+      <label for="notes">Your study notes</label>
+      <textarea id="notes" placeholder="Paste your notes here…" aria-describedby="feedback" required></textarea>
+      <p id="feedback" role="alert"></p>
+      <div class="actions">
+        <span id="count">0 words</span>
+        <button>Make my short notes <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+
+    <div class="results" aria-live="polite">
+      <section>
+        <h2><span class="icon summary" aria-hidden="true"></span>Summary</h2>
+        <p id="summary"></p>
+      </section>
+      <section>
+        <h2><span class="icon points" aria-hidden="true"></span>Key Points</h2>
+        <ul id="points"></ul>
+      </section>
+      <section>
+        <h2><span class="icon quiz" aria-hidden="true">?</span>Quiz Questions</h2>
+        <ol id="questions"></ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
