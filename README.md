@@ -12,3 +12,18 @@ leave your device.
 
 ## Live demo
 https://shaurya8008.github.io/CheekuNotes/
+
+## Roadmap
+- PDF upload support: extract text from a PDF in the browser and run
+  the same summary flow, no server needed.
+- Hindi and Hinglish notes: handle common Hindi words (hai, ka, ki,
+  mein, aur) so scoring works for mixed-language notes.
+- Flashcards and saved history: flip key points into flashcards and
+  keep past summaries in localStorage.
+
+See the open issues for details on each of these.
+
+## Contributing
+Issues and pull requests are welcome. If you want to work on one of
+the roadmap items, comment on the issue first so we do not duplicate
+effort. Keep everything client-side: no server, no login, no API key.
